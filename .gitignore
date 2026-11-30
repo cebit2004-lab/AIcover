@@ -31,3 +31,11 @@ models/
 原始音频/
 干净人声/
 音色/
+
+# 由原唱分析出的音高数据（随原曲版权，不进仓库）
+*.npz
+
+# 歌词（版权，不进仓库）
+人声编配/*/lyrics.txt
+人声编配/*/verse_score.txt
+人声编配/*/score_full_notes.json

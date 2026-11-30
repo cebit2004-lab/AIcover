@@ -1,0 +1,124 @@
+# 《愿爱无忧》和弦表（G 调原调，约 99.4 BPM，4/4）
+# 每行一个小节，对应 analysis.json 的小节编号。1 个和弦 = 占满整小节；2 个 = 各 2 拍。
+# 第 0 小节是 3 拍弱起（前奏几乎无声，不弹）；第 83 小节只有 3 拍（原曲如此）。
+# 来源：吉他社和弦谱（全曲 G D Em C 循环）+ 从原曲伴奏逐半小节自动识别后核对。
+#   主歌 Em 小节后半低音 B、和弦音 C E B → Cmaj7；副歌 G 小节后半低音 F# → D/F#。
+#   第 0–203 秒用 analyze_song.py 的拍点，之后按实际跟踪到的拍点补齐（脚本只跟到 202 秒）。
+
+# 小节 段落    和弦
+1   break    G
+2   break    D
+3   break    Em  C
+4   inter    G  D
+5   inter    Em  C
+6   inter    G  D
+7   inter    Em  C
+8   inter    G  D
+9   inter    Em  C
+10  inter    G  D
+11  inter    Em  C
+12  verse    G  D
+13  verse    Em  Cmaj7
+14  verse    G  D
+15  verse    Em  Cmaj7
+16  verse    G  D
+17  verse    Em  Cmaj7
+18  verse    G  D
+19  verse    Em  Cmaj7
+20  verse    G  D
+21  verse    Em  Cmaj7
+22  verse    G  D
+23  verse    Em  Cmaj7
+24  verse    G  D
+25  verse    Em  Cmaj7
+26  verse    G  D
+27  verse    Em  Cmaj7
+28  chorus   G  D/F#
+29  chorus   Em  C
+30  chorus   G  D/F#
+31  chorus   Em  C
+32  chorus   G  D/F#
+33  chorus   Em  C
+34  chorus   G  D/F#
+35  chorus   Em  C
+36  inter    G
+37  inter    Em  Cmaj7
+38  inter    G
+39  inter    Em  Cmaj7
+40  inter    G
+41  inter    Em  Cmaj7
+42  inter    G
+43  inter    Em  Cmaj7
+44  verse    G  D
+45  verse    Em  Cmaj7
+46  verse    G  D
+47  verse    Em  Cmaj7
+48  verse    G  D
+49  verse    Em  Cmaj7
+50  verse    G  D
+51  verse    Em  Cmaj7
+52  verse    G  D
+53  verse    Em  Cmaj7
+54  verse    G  D
+55  verse    Em  Cmaj7
+56  verse    G  D
+57  verse    Em  Cmaj7
+58  verse    G  D
+59  verse    Em  Cmaj7
+60  chorus   G  D/F#
+61  chorus   Em  C
+62  chorus   G  D/F#
+63  chorus   Em  C
+64  chorus   G  D/F#
+65  chorus   Em  C
+66  chorus   G  D/F#
+67  chorus   Em  C
+68  inter    C  D
+69  inter    G
+70  inter    C  D/F#
+71  inter    Em
+72  inter    C  D
+73  inter    G
+74  inter    C  D
+75  inter    Em
+76  final    G  Em
+77  final    Em  G
+78  final    G  Em
+79  final    Em  G
+80  final    G  Em
+81  final    Em  G
+82  final    G  Em
+83  final    Em
+84  pre      Bm  Am
+85  pre      Em  C
+86  pre      D  D/F#
+87  pre      Em
+88  pre      Bm  Am
+89  pre      Em  C
+90  pre      D  D/F#
+91  pre      Em
+92  chorus   G  D/F#
+93  chorus   Em  C
+94  chorus   G  D/F#
+95  chorus   Em  C
+96  chorus   G  D/F#
+97  chorus   Em  C
+98  chorus   G  D/F#
+99  chorus   Em  C
+100 chorus   G  D/F#
+101 chorus   Em  C
+102 chorus   G  D/F#
+103 chorus   Em  C
+104 chorus   G  D/F#
+105 chorus   Em  C
+106 chorus   G  D/F#
+107 chorus   Em  C
+108 outro    Em  Am
+109 outro    Em
+110 outro    G  Bm
+111 outro    Bm
+112 outro    G  Am
+113 outro    Em
+114 outro    G  Bm
+115 outro    Am  G
+116 outro    G
