@@ -12,6 +12,7 @@
 import argparse
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 import time
@@ -55,11 +56,20 @@ def process(song: Path, out_root: Path, n_steps: int) -> None:
     dest = out_root / song.stem
     dest.mkdir(parents=True, exist_ok=True)
     print(f"\n== {song.name} → {dest}")
-    for i, (model, src_name, names) in enumerate(STEPS[:n_steps], 1):
-        src = song if src_name is None else dest / src_name
-        secs = run_step(Separator, model, src, names, dest)
-        outs = " / ".join(sorted(set(names.values())))
-        print(f"  步骤 {i}：{outs}（{secs:.0f} 秒）")
+    # 有的机器上 audio-separator 读不了 m4a / webm，先用 ffmpeg 转成 WAV
+    tmp_wav = None
+    if song.suffix.lower() not in (".wav", ".flac"):
+        tmp_wav = dest / "_input.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(song), str(tmp_wav)], check=True)
+    try:
+        for i, (model, src_name, names) in enumerate(STEPS[:n_steps], 1):
+            src = (tmp_wav or song) if src_name is None else dest / src_name
+            secs = run_step(Separator, model, src, names, dest)
+            outs = " / ".join(sorted(set(names.values())))
+            print(f"  步骤 {i}：{outs}（{secs:.0f} 秒）")
+    finally:
+        if tmp_wav and tmp_wav.exists():
+            tmp_wav.unlink()
 
 
 def main() -> int:

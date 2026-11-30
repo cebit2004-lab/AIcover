@@ -1,0 +1,67 @@
+# 《絕》和弦表（C 调，约 65 BPM）
+# 每行一个小节（4 拍），对应 analysis.json 里的小节编号和起始时间。
+# 一行写 1 个和弦 = 占满 4 拍；2 个 = 各 2 拍；4 个 = 各 1 拍。
+# 段落名决定钢琴的织体：verse / pre / chorus / inter / break / final / outro
+# 来源：Chord4、Polygon 两份和弦谱 + 从原曲伴奏自动识别，逐格核对。
+# 注意：原曲在第一遍副歌后有半小节插入，所以 21–38 小节的和弦是跨小节线对齐的。
+
+# 小节  段落     和弦
+0   verse    C      Em
+1   verse    Am     Em/G
+2   verse    F      Em
+3   verse    Dm7    G
+4   verse    C      Em
+5   verse    Am     G
+6   verse    F      Em
+7   verse    Dm7    G
+8   pre      Am     Em
+9   pre      F      C
+10  pre      Am     Em
+11  pre      Dm7    G
+12  chorus   C      G/B
+13  chorus   Am     Em/G
+14  chorus   F      Em7
+15  chorus   Dm7    G
+16  chorus   C      G/B
+17  chorus   Am     G
+18  chorus   F      Em     Dm7    G7
+19  chorus   C
+20  inter    Cmaj7
+21  inter    Am     C
+22  inter    Em     F
+23  inter    Em     Dm7
+24  inter    Em     F
+25  inter    Em     Dm7
+26  pre      G      Am
+27  pre      Em     F
+28  pre      C      Am
+29  pre      Em     Dm7
+30  pre      G      C
+31  chorus   G/B    Am
+32  chorus   Em/G   F
+33  chorus   Em7    Dm7
+34  chorus   G      C
+35  chorus   G/B    Am
+36  chorus   G      F
+37  chorus   Em     Dm7    G7
+38  chorus   C
+39  chorus   C      G/B
+40  chorus   Am     Em/G
+41  chorus   F      Em7
+42  chorus   Dm7    G
+43  chorus   C      G/B
+44  chorus   Am     G
+45  chorus   F      Em     Dm7    G7
+46  chorus   C
+47  break    Cadd9
+48  final    C      Em
+49  final    Am     Em
+50  final    F      Em
+51  final    Dm7    G
+52  final    C      F
+53  final    Em     F      G
+54  outro    C      Gsus4
+55  outro    C      C/G
+56  outro    F      G
+57  outro    C
+58  outro    C

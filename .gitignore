@@ -19,3 +19,15 @@ __pycache__/
 # 本机设置
 .claude/
 .DS_Store
+
+# 另一台机器的本机目录（.venv / .models 是指向它们的软链接）
+.venv
+.models
+venv/
+models/
+# 本机素材：原始音频、旧分离结果、音色库
+*.webm
+*.sf2
+原始音频/
+干净人声/
+音色/
