@@ -1,0 +1,115 @@
+# JMQ 伴奏和弦表（D 大调 = 原曲 A 大调升 5 个半音）。自动识别，请对照和弦谱修改。
+# 格式：小节 段落 和弦 [第二个和弦=后半小节]   段落：intro verse chorus interlude bridge instchorus outro end rest
+# 小节号与 ACE Studio 工程一致（第 1 小节是空拍）。原调和弦写在注释里。
+1 rest
+2 intro D           # 原调 A  0:02.14
+3 intro A           # 原调 E  0:04.28
+4 intro Bm          # 原调 F#m  0:06.43
+5 intro G           # 原调 D  0:08.57
+6 verse D           # 原调 A  0:10.71
+7 verse A           # 原调 E  0:12.85
+8 verse Bm          # 原调 F#m  0:15.00
+9 verse G           # 原调 D  0:17.14
+10 verse D           # 原调 A  0:19.28
+11 verse A           # 原调 E  0:21.42
+12 verse Bm          # 原调 F#m  0:23.57
+13 verse D                    # 原调 E  0:25.71 [自动修正，原 A]
+14 verse G           # 原调 D  0:27.85
+15 verse G           # 原调 D  0:29.99
+16 verse D           # 原调 A  0:32.13
+17 verse D                    # 原调 E  0:34.28 [自动修正，原 A]
+18 verse G           # 原调 D  0:36.42
+19 verse G           # 原调 D  0:38.56
+20 verse D           # 原调 A  0:40.70
+21 verse D                  # 原调 E A  0:42.85 [自动修正，原 A D]
+22 verse G           # 原调 D  0:44.99
+23 verse D           # 原调 A  0:47.13
+24 verse D           # 原调 A  0:49.27
+25 verse D           # 原调 A  0:51.42
+26 verse G           # 原调 D  0:53.56
+27 verse D           # 原调 A  0:55.70
+28 verse A           # 原调 E  0:57.84
+29 verse A           # 原调 E  0:59.99
+30 chorus G A         # 原调 D E  1:02.13
+31 chorus D           # 原调 A E  1:04.27
+32 chorus G A         # 原调 D A  1:06.41
+33 chorus D           # 原调 A E  1:08.55
+34 chorus G A         # 原调 D E  1:10.70
+35 chorus F#m Bm      # 原调 C#m F#m  1:12.84
+36 chorus G A         # 原调 D E  1:14.98
+37 chorus D           # 原调 A  1:17.12
+38 chorus G A         # 原调 D E  1:19.27
+39 chorus D           # 原调 A E  1:21.41
+40 chorus G A         # 原调 D E  1:23.55
+41 chorus D           # 原调 A  1:25.69
+42 chorus G A         # 原调 D E  1:27.84
+43 chorus F#m Bm      # 原调 C#m F#m  1:29.98
+44 chorus G A         # 原调 D E  1:32.12
+45 chorus D           # 原调 A E  1:34.26
+46 interlude D           # 原调 E A  1:36.46
+47 interlude D           # 原调 A  1:39.02
+48 interlude G           # 原调 D  1:41.63
+49 interlude D           # 原调 A  1:44.24
+50 interlude G           # 原调 D  1:46.85
+51 verse D           # 原调 A  1:49.46
+52 verse Bm                   # 原调 D  1:52.07 [自动修正，原 G]
+53 verse D           # 原调 A  1:54.68
+54 verse Bm          # 原调 F#m  1:57.29
+55 verse G           # 原调 D  1:59.89
+56 verse D           # 原调 A  2:02.50
+57 verse G           # 原调 D  2:05.11
+58 verse D           # 原调 A  2:07.72
+59 verse G           # 原调 D  2:10.33
+60 verse D           # 原调 A  2:12.94
+61 verse G           # 原调 D  2:15.55
+62 chorus A                  # 原调 A E  2:18.16 [自动修正，原 D A]
+63 chorus G A         # 原调 D E  2:20.77
+64 chorus D           # 原调 A  2:23.37
+65 chorus G A         # 原调 D E  2:25.98
+66 chorus D           # 原调 A  2:28.59
+67 chorus G A         # 原调 D E  2:31.20
+68 chorus F#m Bm      # 原调 C#m F#m  2:33.81
+69 chorus G A         # 原调 D E  2:36.42
+70 chorus D           # 原调 A  2:39.03
+71 chorus G A         # 原调 D E  2:41.64
+72 chorus D           # 原调 A  2:44.25
+73 chorus G A         # 原调 D E  2:46.86
+74 chorus D           # 原调 A  2:49.46
+75 chorus G A         # 原调 D E  2:52.07
+76 chorus F#m Bm      # 原调 C#m F#m  2:54.68
+77 chorus G A         # 原调 D E  2:57.29
+78 chorus D           # 原调 A  2:59.90
+79 bridge G           # 原调 D  3:02.51
+80 bridge D           # 原调 A  3:05.12
+81 bridge G           # 原调 D  3:07.73
+82 bridge D           # 原调 A  3:10.34
+83 bridge G           # 原调 D  3:12.94
+84 bridge D           # 原调 A  3:15.55
+85 bridge G           # 原调 D  3:18.16
+86 bridge D           # 原调 A  3:20.77
+87 instchorus G A         # 原调 D E  3:23.38
+88 instchorus D           # 原调 A  3:25.99
+89 instchorus G A         # 原调 D E  3:28.60
+90 instchorus D           # 原调 A  3:31.21
+91 instchorus G A         # 原调 D E  3:33.82
+92 instchorus F#m Bm      # 原调 C#m F#m  3:36.43
+93 instchorus G A         # 原调 D E  3:39.03
+94 chorus D           # 原调 A  3:41.64
+95 chorus G A         # 原调 D E  3:44.25
+96 chorus D           # 原调 A  3:46.86
+97 chorus G A         # 原调 D E  3:49.47
+98 chorus D           # 原调 A  3:52.08
+99 chorus G A         # 原调 D E  3:54.69
+100 chorus D           # 原调 A  3:57.30
+101 chorus G           # 原调 D  3:59.91
+102 chorus D          # 原调 C  4:02.51
+103 outro D           # 原调 A  4:05.12
+104 outro G           # 原调 D  4:07.73
+105 outro D           # 原调 A  4:10.34
+106 outro G           # 原调 D  4:12.95
+107 outro D           # 原调 A  4:15.56
+108 outro G           # 原调 D  4:18.17
+109 outro D           # 原调 A  4:20.78
+110 outro G D         # 原调 D A  4:23.39
+111 outro D           # 原调 A  4:26.00
+112 end D          # 结尾和弦

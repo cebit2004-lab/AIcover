@@ -1,0 +1,21 @@
+# 音频（原曲、分离结果、AI 翻唱成品都有版权，不进公开仓库）
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aif
+*.aiff
+人声分离/
+ACE导出/
+ACE工程/
+*.acep
+
+# 环境与模型
+.venv/
+.models/
+__pycache__/
+*.pyc
+
+# 本机设置
+.claude/
+.DS_Store
