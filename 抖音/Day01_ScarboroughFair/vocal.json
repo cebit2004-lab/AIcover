@@ -1,0 +1,596 @@
+[
+ {
+  "verse": 1,
+  "phrase": 1,
+  "text": "Are you going to Scarborough Fair",
+  "notes": [
+   {
+    "pos": 5760,
+    "dur": 960,
+    "pitch": 64
+   },
+   {
+    "pos": 6720,
+    "dur": 480,
+    "pitch": 64
+   },
+   {
+    "pos": 7200,
+    "dur": 240,
+    "pitch": 71
+   },
+   {
+    "pos": 7440,
+    "dur": 720,
+    "pitch": 71
+   },
+   {
+    "pos": 8160,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 8640,
+    "dur": 720,
+    "pitch": 66
+   },
+   {
+    "pos": 9360,
+    "dur": 240,
+    "pitch": 67
+   },
+   {
+    "pos": 9600,
+    "dur": 480,
+    "pitch": 66
+   },
+   {
+    "pos": 10080,
+    "dur": 1440,
+    "pitch": 64
+   }
+  ]
+ },
+ {
+  "verse": 1,
+  "phrase": 2,
+  "text": "Parsley, sage, rosemary and thyme",
+  "notes": [
+   {
+    "pos": 12000,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 12480,
+    "dur": 480,
+    "pitch": 74
+   },
+   {
+    "pos": 12960,
+    "dur": 960,
+    "pitch": 76
+   },
+   {
+    "pos": 13920,
+    "dur": 480,
+    "pitch": 74
+   },
+   {
+    "pos": 14400,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 14880,
+    "dur": 480,
+    "pitch": 73
+   },
+   {
+    "pos": 15360,
+    "dur": 480,
+    "pitch": 69
+   },
+   {
+    "pos": 15840,
+    "dur": 720,
+    "pitch": 71
+   }
+  ]
+ },
+ {
+  "verse": 1,
+  "phrase": 3,
+  "text": "Remember me to one who lives there",
+  "notes": [
+   {
+    "pos": 16800,
+    "dur": 480,
+    "pitch": 76
+   },
+   {
+    "pos": 17280,
+    "dur": 960,
+    "pitch": 76
+   },
+   {
+    "pos": 18240,
+    "dur": 480,
+    "pitch": 76
+   },
+   {
+    "pos": 18720,
+    "dur": 960,
+    "pitch": 74
+   },
+   {
+    "pos": 19680,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 20160,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 20640,
+    "dur": 480,
+    "pitch": 69
+   },
+   {
+    "pos": 21120,
+    "dur": 480,
+    "pitch": 67
+   },
+   {
+    "pos": 21600,
+    "dur": 1200,
+    "pitch": 66
+   }
+  ]
+ },
+ {
+  "verse": 1,
+  "phrase": 4,
+  "text": "She once was a true love of mine",
+  "notes": [
+   {
+    "pos": 23040,
+    "dur": 960,
+    "pitch": 64
+   },
+   {
+    "pos": 24000,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 24480,
+    "dur": 960,
+    "pitch": 69
+   },
+   {
+    "pos": 25440,
+    "dur": 480,
+    "pitch": 67
+   },
+   {
+    "pos": 25920,
+    "dur": 480,
+    "pitch": 66
+   },
+   {
+    "pos": 26400,
+    "dur": 480,
+    "pitch": 64
+   },
+   {
+    "pos": 26880,
+    "dur": 480,
+    "pitch": 62
+   },
+   {
+    "pos": 27360,
+    "dur": 1200,
+    "pitch": 64
+   }
+  ]
+ },
+ {
+  "verse": 2,
+  "phrase": 1,
+  "text": "Tell her to make me a cambric shirt",
+  "notes": [
+   {
+    "pos": 28800,
+    "dur": 960,
+    "pitch": 64
+   },
+   {
+    "pos": 29760,
+    "dur": 480,
+    "pitch": 64
+   },
+   {
+    "pos": 30240,
+    "dur": 240,
+    "pitch": 71
+   },
+   {
+    "pos": 30480,
+    "dur": 720,
+    "pitch": 71
+   },
+   {
+    "pos": 31200,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 31680,
+    "dur": 720,
+    "pitch": 66
+   },
+   {
+    "pos": 32400,
+    "dur": 240,
+    "pitch": 67
+   },
+   {
+    "pos": 32640,
+    "dur": 480,
+    "pitch": 66
+   },
+   {
+    "pos": 33120,
+    "dur": 1440,
+    "pitch": 64
+   }
+  ]
+ },
+ {
+  "verse": 2,
+  "phrase": 2,
+  "text": "Parsley, sage, rosemary and thyme",
+  "notes": [
+   {
+    "pos": 35040,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 35520,
+    "dur": 480,
+    "pitch": 74
+   },
+   {
+    "pos": 36000,
+    "dur": 960,
+    "pitch": 76
+   },
+   {
+    "pos": 36960,
+    "dur": 480,
+    "pitch": 74
+   },
+   {
+    "pos": 37440,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 37920,
+    "dur": 480,
+    "pitch": 73
+   },
+   {
+    "pos": 38400,
+    "dur": 480,
+    "pitch": 69
+   },
+   {
+    "pos": 38880,
+    "dur": 720,
+    "pitch": 71
+   }
+  ]
+ },
+ {
+  "verse": 2,
+  "phrase": 3,
+  "text": "Without any seam or needlework",
+  "notes": [
+   {
+    "pos": 39840,
+    "dur": 480,
+    "pitch": 76
+   },
+   {
+    "pos": 40320,
+    "dur": 960,
+    "pitch": 76
+   },
+   {
+    "pos": 41280,
+    "dur": 480,
+    "pitch": 76
+   },
+   {
+    "pos": 41760,
+    "dur": 960,
+    "pitch": 74
+   },
+   {
+    "pos": 42720,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 43200,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 43680,
+    "dur": 480,
+    "pitch": 69
+   },
+   {
+    "pos": 44160,
+    "dur": 480,
+    "pitch": 67
+   },
+   {
+    "pos": 44640,
+    "dur": 1200,
+    "pitch": 66
+   }
+  ]
+ },
+ {
+  "verse": 2,
+  "phrase": 4,
+  "text": "Then she'll be a true love of mine",
+  "notes": [
+   {
+    "pos": 46080,
+    "dur": 960,
+    "pitch": 64
+   },
+   {
+    "pos": 47040,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 47520,
+    "dur": 960,
+    "pitch": 69
+   },
+   {
+    "pos": 48480,
+    "dur": 480,
+    "pitch": 67
+   },
+   {
+    "pos": 48960,
+    "dur": 480,
+    "pitch": 66
+   },
+   {
+    "pos": 49440,
+    "dur": 480,
+    "pitch": 64
+   },
+   {
+    "pos": 49920,
+    "dur": 480,
+    "pitch": 62
+   },
+   {
+    "pos": 50400,
+    "dur": 1200,
+    "pitch": 64
+   }
+  ]
+ },
+ {
+  "verse": 3,
+  "phrase": 1,
+  "text": "Are you going to Scarborough Fair",
+  "notes": [
+   {
+    "pos": 63360,
+    "dur": 960,
+    "pitch": 64
+   },
+   {
+    "pos": 64320,
+    "dur": 480,
+    "pitch": 64
+   },
+   {
+    "pos": 64800,
+    "dur": 240,
+    "pitch": 71
+   },
+   {
+    "pos": 65040,
+    "dur": 720,
+    "pitch": 71
+   },
+   {
+    "pos": 65760,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 66240,
+    "dur": 720,
+    "pitch": 66
+   },
+   {
+    "pos": 66960,
+    "dur": 240,
+    "pitch": 67
+   },
+   {
+    "pos": 67200,
+    "dur": 480,
+    "pitch": 66
+   },
+   {
+    "pos": 67680,
+    "dur": 1440,
+    "pitch": 64
+   }
+  ]
+ },
+ {
+  "verse": 3,
+  "phrase": 2,
+  "text": "Parsley, sage, rosemary and thyme",
+  "notes": [
+   {
+    "pos": 69600,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 70080,
+    "dur": 480,
+    "pitch": 74
+   },
+   {
+    "pos": 70560,
+    "dur": 960,
+    "pitch": 76
+   },
+   {
+    "pos": 71520,
+    "dur": 480,
+    "pitch": 74
+   },
+   {
+    "pos": 72000,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 72480,
+    "dur": 480,
+    "pitch": 73
+   },
+   {
+    "pos": 72960,
+    "dur": 480,
+    "pitch": 69
+   },
+   {
+    "pos": 73440,
+    "dur": 720,
+    "pitch": 71
+   }
+  ]
+ },
+ {
+  "verse": 3,
+  "phrase": 3,
+  "text": "Remember me to one who lives there",
+  "notes": [
+   {
+    "pos": 74400,
+    "dur": 480,
+    "pitch": 76
+   },
+   {
+    "pos": 74880,
+    "dur": 960,
+    "pitch": 76
+   },
+   {
+    "pos": 75840,
+    "dur": 480,
+    "pitch": 76
+   },
+   {
+    "pos": 76320,
+    "dur": 960,
+    "pitch": 74
+   },
+   {
+    "pos": 77280,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 77760,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 78240,
+    "dur": 480,
+    "pitch": 69
+   },
+   {
+    "pos": 78720,
+    "dur": 480,
+    "pitch": 67
+   },
+   {
+    "pos": 79200,
+    "dur": 1200,
+    "pitch": 66
+   }
+  ]
+ },
+ {
+  "verse": 3,
+  "phrase": 4,
+  "text": "She once was a true love of mine",
+  "notes": [
+   {
+    "pos": 80640,
+    "dur": 960,
+    "pitch": 64
+   },
+   {
+    "pos": 81600,
+    "dur": 480,
+    "pitch": 71
+   },
+   {
+    "pos": 82080,
+    "dur": 960,
+    "pitch": 69
+   },
+   {
+    "pos": 83040,
+    "dur": 480,
+    "pitch": 67
+   },
+   {
+    "pos": 83520,
+    "dur": 480,
+    "pitch": 66
+   },
+   {
+    "pos": 84000,
+    "dur": 480,
+    "pitch": 64
+   },
+   {
+    "pos": 84480,
+    "dur": 480,
+    "pitch": 62
+   },
+   {
+    "pos": 84960,
+    "dur": 2880,
+    "pitch": 64
+   }
+  ]
+ }
+]
