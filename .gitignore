@@ -41,3 +41,8 @@ models/
 人声编配/*/score_full_notes*.json
 人声编配/*/pin_*.json
 人声编配/*/tone_*.json
+
+# 抖音 MV：歌词时间表（含歌词原文）、成品视频（含翻唱音频）、版面样图（画面里有歌词）都不进库
+抖音/*/lyrics.json
+*.mp4
+抖音/*/版面样图/
